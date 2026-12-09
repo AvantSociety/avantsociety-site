@@ -5,15 +5,27 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Avant Society | Case Intelligence</title>
 <meta name="description" content="Case Intelligence takes small civil litigation firms in Georgia and Alabama through discovery production in one ordered workflow: screened, designated, checked, Bates-numbered and cited. Documents stay on your computer.">
+<link rel="canonical" href="https://avantsociety.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://avantsociety.com/">
+<meta property="og:image" content="https://avantsociety.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Avant Society Case Intelligence: every document accounted for, every citation traced to its source.">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:title" content="Avant Society | Every document accounted for">
 <meta property="og:description" content="Discovery production for small civil litigation firms. Documents stay on your computer. Your attorney makes every call.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"Avant Society","description":"Discovery production support for small civil litigation firms in Georgia and Alabama.","areaServed":["Georgia","Alabama"],"makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":"Case Intelligence","serviceType":"Litigation discovery production"}}}
+{"@context":"https://schema.org","@type":"Organization","name":"Avant Society","url":"https://avantsociety.com/","description":"Discovery production support for small civil litigation firms in Georgia and Alabama.","areaServed":["Georgia","Alabama"],"makesOffer":{"@type":"Offer","itemOffered":{"@type":"Service","name":"Case Intelligence","serviceType":"Litigation discovery production"}}}
 </script>
 <style>
+@font-face{font-family:Newsreader;font-style:normal;font-weight:200 800;font-display:swap;src:url(/fonts/newsreader-latin.woff2) format("woff2")}
+@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(/fonts/inter-latin.woff2) format("woff2")}
 /*
 VOICE: formal, calm, exact. Written for a managing partner, not a technologist.
 IDEA: a production built in order. Bates numbers, a cited passage, a readiness check.
@@ -24,7 +36,7 @@ LAYOUT: full-width ink hero with the stack, then white bands that read like a sh
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#0f141c);--ink:light-dark(#18202b,#e7eaef);--soft:light-dark(#4a5565,#a5adb9);
 --deep:light-dark(#141c27,#0a0e14);--deepink:#f2f4f7;--line:light-dark(#dfe3e8,#2a3340);
---zone:light-dark(#f2f4f7,#151c26);--red:light-dark(#b3122b,#e5485f);--paper:#ffffff;--paperink:#1b2330}
+--zone:light-dark(#f2f4f7,#151c26);--red:light-dark(#b3122b,#e5485f);--btn:light-dark(#b3122b,#c8102e);--paper:#ffffff;--paperink:#1b2330}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
@@ -37,7 +49,7 @@ a{color:inherit}
 .band{padding:clamp(48px,6vw,96px) max(5vw,18px)}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;border-radius:6px;font-weight:600;text-decoration:none;font-size:16px;border:1.5px solid transparent;transition:transform .15s ease}
 .btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
-.btn.primary{background:var(--red);color:#fff}
+.btn.primary{background:var(--btn);color:#fff}
 .btn.ghost{border-color:currentColor}
 .btn:hover{transform:translateY(-1px)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn:hover{transform:none}}
@@ -45,11 +57,11 @@ a{color:inherit}
 /* nav */
 nav{position:sticky;top:0;z-index:5;background:var(--deep);color:var(--deepink);border-bottom:1px solid #ffffff14}
 nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,18px);flex-wrap:wrap}
-.brand{font-family:Newsreader,Georgia,serif;font-size:22px;font-weight:600;text-decoration:none;letter-spacing:.2px}
+.brand{font-family:Newsreader,Georgia,serif;font-size:22px;font-weight:600;text-decoration:none;letter-spacing:.2px;display:inline-flex;align-items:center;min-height:44px}
 .brand span{color:#ff8a9a}
 nav ul{display:flex;gap:22px;list-style:none;margin:0;padding:0;flex-wrap:wrap;align-items:center}
-nav ul a{text-decoration:none;font-size:15px;opacity:.85}nav ul a:hover{opacity:1}
-nav .btn{min-height:40px;padding:0 16px;font-size:15px}
+nav ul a{text-decoration:none;font-size:15px;opacity:.85;display:inline-flex;align-items:center;min-height:44px}nav ul a:hover{opacity:1}
+nav .btn{min-height:44px;padding:0 16px;font-size:15px}
 
 /* hero */
 .hero{background:var(--deep);color:var(--deepink)}
@@ -84,7 +96,10 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 .trust{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(18px,3vw,40px)}
 .trust div{border-top:2px solid var(--ink);padding-top:18px}
 .trust p{color:var(--soft);font-size:15px;margin-top:8px}
-.protocol{margin-top:32px;color:var(--soft);font-size:15px;max-width:46em}
+.protocol{margin-top:18px;color:var(--soft);font-size:15px;max-width:46em}
+.datalist{margin:32px 0 0;padding:0;list-style:none;display:grid;gap:10px;max-width:52em;color:var(--soft);font-size:15px}
+.datalist li{padding-left:18px;position:relative}
+.datalist li::before{content:"";position:absolute;left:0;top:.65em;width:7px;height:7px;border-radius:50%;background:var(--red)}
 
 .deliver{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
 .index{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--bg)}
@@ -102,7 +117,7 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 
 /* founding offer */
 .offer{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
-.offer div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:24px}
+.offer>div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:24px}
 .offer .big{font-family:Newsreader,Georgia,serif;font-size:clamp(34px,4vw,44px);font-weight:600;line-height:1;color:var(--red)}
 .offer h3{margin:12px 0 6px}
 .offer p{color:var(--soft);font-size:15px}
@@ -116,9 +131,9 @@ nav .btn{min-height:40px;padding:0 16px;font-size:15px}
 .call .note{font-size:13px;color:#9aa3b0;margin-top:14px}
 
 .faq{max-width:820px}
-details{border-top:1px solid var(--line);padding:18px 0}
+details{border-top:1px solid var(--line);padding:10px 0}
 details:last-of-type{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px;min-height:28px}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:44px}
 summary::-webkit-details-marker{display:none}
 summary::after{content:"+";font-size:22px;line-height:1;color:var(--red)}
 details[open] summary::after{content:"\2212"}
@@ -155,7 +170,7 @@ nav ul li:not(:last-child){display:none}
   <div class="wrap">
     <div>
       <p class="kicker">Case Intelligence, for civil litigation firms in Georgia and Alabama</p>
-      <h1>Every document accounted for. Every fact cited.</h1>
+      <h1>Every document accounted for. Every citation traced to its source.</h1>
       <p class="lead">Case Intelligence takes a discovery set through one ordered workflow: screened against your criteria, designated by your attorney, checked for gaps, Bates-numbered, and assembled into a chronology and a cited digest. It runs in your browser, so your documents stay on your computer.</p>
       <div class="ctas">
         <a class="btn primary" href="https://calendar.app.google/txfSbNYUGYwFfGTr6" target="_blank" rel="noopener">Book a 20-minute walkthrough</a>
@@ -163,7 +178,7 @@ nav ul li:not(:last-child){display:none}
       </div>
       <ul class="assure">
         <li>Documents stay on your computer</li>
-        <li>Every citation points to its exact passage</li>
+        <li>Every citation opens to its exact passage</li>
         <li>Your attorney makes every call</li>
       </ul>
     </div>
@@ -227,10 +242,10 @@ nav ul li:not(:last-child){display:none}
       <p>One ordered workflow, from the documents you collected to the package you serve. Each stage shows what it still needs before the work can move on.</p>
     </div>
     <div class="steps">
-      <div class="step"><div class="n">1</div><h3>Load and screen</h3><p>Add PDFs, Word files, emails, text and CSV. Each document is screened against the parties, search terms and date range your attorney sets, and the reason for each result is shown.</p></div>
-      <div class="step"><div class="n">2</div><h3>Designate and check</h3><p>Your attorney marks each document Produce, Redact, Withhold or Not Responsive. A readiness check holds back anything that can't safely go out and says what will fix it.</p></div>
+      <div class="step"><div class="n">1</div><h3>Load and screen</h3><p>Add text-based PDFs, Word (.docx) files, emails saved as .eml, and text or CSV files. Scanned PDFs are flagged for OCR. Each document is screened against the parties, search terms and date range your attorney sets, and the reason for each result is shown.</p></div>
+      <div class="step"><div class="n">2</div><h3>Designate and check</h3><p>Your attorney marks each document Produce, Redact, Withhold or Not Responsive. A readiness check holds back documents it finds unreadable, scanned without text, duplicated or apparently outside the matter, and says what will fix each one.</p></div>
       <div class="step"><div class="n">3</div><h3>Number, date and cite</h3><p>Bates numbers are assigned to each document. Dates become a chronology, and passages with dates, amounts, parties and key legal terms are cited to the exact text.</p></div>
-      <div class="step"><div class="n">4</div><h3>Approve and export</h3><p>A named attorney records approval, and any later change voids it. Exports wait for a current readiness check, and anything not yet approved is labeled as a draft.</p></div>
+      <div class="step"><div class="n">4</div><h3>Approve and export</h3><p>A named attorney records approval. Changing the documents, designations, privilege entries or screening voids it. The production deliverables wait for a current readiness check, and until approval the citation digest is marked as a draft.</p></div>
     </div>
   </div>
 </section>
@@ -246,7 +261,12 @@ nav ul li:not(:last-child){display:none}
       <div><h3>The lawyer decides</h3><p>The software screens, checks, cites and flags. Relevance, privilege and production calls belong to your attorney, and each one is recorded.</p></div>
       <div><h3>Every step on the record</h3><p>Each action is logged with the name entered, the time and what changed. Entries are chained together, so a later change to the log can be detected.</p></div>
     </div>
-    <p class="protocol">The working matter is saved in that browser until you clear it. Before your first matter, we take you through our written Data Handling Protocol, built around Rule 1.6 as applied in Georgia and Alabama and ABA Formal Opinion 512.</p>
+    <ul class="datalist">
+      <li>Each matter is saved in the browser on the computer where it was created. It does not sync to other computers, browsers or private windows.</li>
+      <li>Browsers can clear stored data, so export the production package when you finish. Clearing a matter removes it and its log from that browser.</li>
+      <li>There are no Avant Society accounts, and we can't see your matters. Anyone who uses that computer and browser can open them.</li>
+    </ul>
+    <p class="protocol">Before your first matter, we walk your team through our written data handling protocol.</p>
   </div>
 </section>
 
@@ -257,7 +277,7 @@ nav ul li:not(:last-child){display:none}
       <p style="margin-top:14px;color:var(--soft);font-size:17px">A complete production package, built as you go from the matter itself rather than assembled the night before it's due.</p>
     </div>
     <div class="index" role="list">
-      <div class="row"><span>Production package</span><span>Exports after a current readiness check</span></div>
+      <div class="row"><span>Production package</span><span>Waits for a current readiness check</span></div>
       <div class="row" role="listitem"><span><b>Privilege log</b></span><span>Every withheld or redacted document</span></div>
       <div class="row" role="listitem"><span><b>Production index</b></span><span>Bates number by document</span></div>
       <div class="row" role="listitem"><span><b>Exceptions report</b></span><span>What was held back, and why</span></div>
@@ -276,8 +296,9 @@ nav ul li:not(:last-child){display:none}
       <div style="margin-top:24px"><a class="btn primary" href="https://calendar.app.google/txfSbNYUGYwFfGTr6" target="_blank" rel="noopener">Book 20 minutes</a></div>
     </div>
     <div class="video" id="video-slot">
-      <video controls playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;background:#000" aria-label="Case Intelligence in 90 seconds">
+      <video controls playsinline preload="metadata" poster="poster.jpg" style="position:absolute;inset:0;width:100%;height:100%;background:#000" aria-label="Case Intelligence in 90 seconds">
         <source src="case-intelligence.mp4" type="video/mp4">
+        <track kind="captions" src="case-intelligence.vtt" srclang="en" label="English" default>
         Your browser can't play this video here.
       </video>
     </div>
@@ -291,9 +312,9 @@ nav ul li:not(:last-child){display:none}
       <p>We are opening Case Intelligence to three founding firms. The offer closes January 31.</p>
     </div>
     <div class="offer">
-      <div><div class="big">10 hours</div><h3>Saved in your first month, guaranteed</h3><p>Measured against how long the same work takes your team today. At $300 an hour, that is $3,000 of capacity returned.</p></div>
-      <div><div class="big">$500</div><h3>Founding rate</h3><p>Reserved for the first three firms, with the ten-hour guarantee included.</p></div>
-      <div><div class="big">Jan 31</div><h3>Offer closes</h3><p>Founding spots are held in the order walkthroughs are booked.</p></div>
+      <div><div class="big">$500</div><h3>Your first month</h3><p>Use Case Intelligence on as many matters as you like during your first month.</p></div>
+      <div><div class="big">Your baseline</div><h3>Measured with you</h3><p>At onboarding we record how long this work takes your team today, so your first month has something real to compare against.</p></div>
+      <div><div class="big">Jan 31</div><h3>Offer closes</h3><p>Founding firms are set up in a screen-share session of up to two hours.</p></div>
     </div>
   </div>
 </section>
@@ -320,11 +341,11 @@ nav ul li:not(:last-child){display:none}
 <section class="band">
   <div class="wrap faq">
     <h2 style="margin-bottom:22px">Common questions</h2>
-    <details><summary>Do our client documents go to the cloud?</summary><p>No. Case Intelligence runs in your web browser and processes documents on your own computer. Nothing is sent to Avant Society or any other server, and the matter is saved in that browser until you clear it.</p></details>
+    <details><summary>Do our client documents go to the cloud?</summary><p>No. Case Intelligence runs in your web browser and processes documents on your own computer. Nothing is sent to Avant Society or any other server. The matter is saved in that browser on that computer, and browsers can clear stored data, so export the package when you finish.</p></details>
     <details><summary>Does the software decide what's relevant or privileged?</summary><p>No. It screens against the criteria your attorney sets, then checks, cites and flags. Every designation and privilege call is your attorney's, and each one is recorded in the audit log.</p></details>
-    <details><summary>How does the ten-hour guarantee work?</summary><p>Before you start, we agree with you on how long this work takes your team today. Case Intelligence's time report records the active time spent on each matter, stage by stage, and we compare your first month against that baseline.</p></details>
+    <details><summary>How will we know it's saving time?</summary><p>At onboarding we record how long this work takes your team today. Case Intelligence's time report shows the active time spent on each matter, stage by stage, so you can compare the two after your first month.</p></details>
     <details><summary>Who is this built for?</summary><p>Civil litigation firms of roughly 2 to 8 attorneys in Georgia and Alabama, especially those handling flat-fee or panel work where discovery hours are hard to recover.</p></details>
-    <details><summary>Will we be on our own with it?</summary><p>No. We work alongside your team on your first matters, and your firm keeps its documents the whole time.</p></details>
+    <details><summary>Will we be on our own with it?</summary><p>No. Setup is a screen-share session of up to two hours. We walk your team through loading and checking a familiar document on your own computer, and your documents stay with you the whole time.</p></details>
   </div>
 </section>
 
